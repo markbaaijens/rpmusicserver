@@ -121,7 +121,7 @@ install_bin_file generate-samba-conf
 install_bin_file flac-health-check
 install_bin_file flac-health-report
 install_bin_file flac-health-repair
-install_bin_file apt-upgade-unattended
+install_bin_file apt-upgrade-unattended
 install_bin_file local-player-start-stop
 install_bin_file local-player-config
 
